@@ -1,0 +1,350 @@
+========================================
+VM304:3 开始全图截图
+VM304:4 基准高度（原始尺寸）: 5273
+VM304:5 请打开Console查看详细调试信息
+VM304:6 ========================================
+VM308:6 === [滚动校验] ===
+VM308:7 期望滚动位置 expectedY: 0
+VM308:8 实际滚动位置 actualY: 0
+VM308:9 偏差 diff: 0
+VM308:10 视口高度 innerHeight: 688
+VM308:11 页面总高度 scrollHeight: 5273
+VM308:12 是否隐藏固定元素 hideFixed: false
+VM308:13 是否第一张截图: true
+VM308:14 最大可滚动位置 maxY: 4585
+VM308:15 是否接近底部 isNearBottom: false
+VM308:25 ✅ 滚动位置准确
+VM308:27 ==================
+VM310:38 [视口检测] stableY= 0 viewportBottom= 688 actualScrollHeight= 5273 maxY= 4585
+VM310:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM310:84 === [scrollInfo 调试（基于实时高度）] ===
+VM310:85 稳定滚动位置 stableY: 0
+VM310:86 视口高度 measuredVH: 688
+VM310:87 实时页面高度 actualScrollHeight: 5273
+VM310:88 最大可滚动位置 maxY: 4585
+VM310:89 是否接近底部 isNearBottom: false
+VM310:90 剩余高度 remaining: 5273
+VM310:91 有效截图高度 effectiveHeight: 688
+VM310:92 截取起始位置 sourceY: 0
+VM310:93 固定元素总高度 fixedElementsHeight: 0
+VM310:94 是否隐藏固定元素 hideFixed: false
+VM310:95 是否第一张截图 isFirst: true
+VM310:96 ========================
+VM311:2 === [截图后诊断] ===
+VM311:3 稳定滚动位置 stableY: 0
+VM311:4 有效截图高度 effectiveHeight: 688
+VM311:5 截取起始位置 sourceY: 0
+VM311:6 是否第一张截图: true
+VM311:7 [截图] 已完成，准备存储segment
+VM311:8 ==================
+VM311:15 [页面宽度检测] 原始宽度: 1404
+VM311:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM311:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM311:18
+VM311:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM311:19
+VM312:2 [截图] 下次滚动到 Y= 688 ，实际截取高度= 688
+VM315:6 === [滚动校验] ===
+VM315:7 期望滚动位置 expectedY: 688
+VM315:8 实际滚动位置 actualY: 688
+VM315:9 偏差 diff: 0
+VM315:10 视口高度 innerHeight: 688
+VM315:11 页面总高度 scrollHeight: 5273
+VM315:12 是否隐藏固定元素 hideFixed: true
+VM315:13 是否第一张截图: false
+VM315:14 最大可滚动位置 maxY: 4585
+VM315:15 是否接近底部 isNearBottom: false
+VM315:25 ✅ 滚动位置准确
+VM315:27 ==================
+VM316:38 [视口检测] stableY= 688 viewportBottom= 1376 actualScrollHeight= 5273 maxY= 4585
+VM316:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM316:84 === [scrollInfo 调试（基于实时高度）] ===
+VM316:85 稳定滚动位置 stableY: 688
+VM316:86 视口高度 measuredVH: 688
+VM316:87 实时页面高度 actualScrollHeight: 5273
+VM316:88 最大可滚动位置 maxY: 4585
+VM316:89 是否接近底部 isNearBottom: false
+VM316:90 剩余高度 remaining: 4585
+VM316:91 有效截图高度 effectiveHeight: 688
+VM316:92 截取起始位置 sourceY: 0
+VM316:93 固定元素总高度 fixedElementsHeight: 0
+VM316:94 是否隐藏固定元素 hideFixed: true
+VM316:95 是否第一张截图 isFirst: false
+VM316:96 ========================
+VM317:2 === [截图后诊断] ===
+VM317:3 稳定滚动位置 stableY: 688
+VM317:4 有效截图高度 effectiveHeight: 688
+VM317:5 截取起始位置 sourceY: 0
+VM317:6 是否第一张截图: false
+VM317:7 [截图] 已完成，准备存储segment
+VM317:8 ==================
+VM317:15 [页面宽度检测] 原始宽度: 1404
+VM317:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM317:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM317:18
+VM317:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM317:19
+VM318:2 [截图] 下次滚动到 Y= 1376 ，实际截取高度= 688
+VM320:6 === [滚动校验] ===
+VM320:7 期望滚动位置 expectedY: 1376
+VM320:8 实际滚动位置 actualY: 1376
+VM320:9 偏差 diff: 0
+VM320:10 视口高度 innerHeight: 688
+VM320:11 页面总高度 scrollHeight: 5273
+VM320:12 是否隐藏固定元素 hideFixed: true
+VM320:13 是否第一张截图: false
+VM320:14 最大可滚动位置 maxY: 4585
+VM320:15 是否接近底部 isNearBottom: false
+VM320:25 ✅ 滚动位置准确
+VM320:27 ==================
+VM321:38 [视口检测] stableY= 1376 viewportBottom= 2064 actualScrollHeight= 5273 maxY= 4585
+VM321:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM321:84 === [scrollInfo 调试（基于实时高度）] ===
+VM321:85 稳定滚动位置 stableY: 1376
+VM321:86 视口高度 measuredVH: 688
+VM321:87 实时页面高度 actualScrollHeight: 5273
+VM321:88 最大可滚动位置 maxY: 4585
+VM321:89 是否接近底部 isNearBottom: false
+VM321:90 剩余高度 remaining: 3897
+VM321:91 有效截图高度 effectiveHeight: 688
+VM321:92 截取起始位置 sourceY: 0
+VM321:93 固定元素总高度 fixedElementsHeight: 0
+VM321:94 是否隐藏固定元素 hideFixed: true
+VM321:95 是否第一张截图 isFirst: false
+VM321:96 ========================
+VM322:2 === [截图后诊断] ===
+VM322:3 稳定滚动位置 stableY: 1376
+VM322:4 有效截图高度 effectiveHeight: 688
+VM322:5 截取起始位置 sourceY: 0
+VM322:6 是否第一张截图: false
+VM322:7 [截图] 已完成，准备存储segment
+VM322:8 ==================
+VM322:15 [页面宽度检测] 原始宽度: 1404
+VM322:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM322:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM322:18
+VM322:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM322:19
+VM323:2 [截图] 下次滚动到 Y= 2064 ，实际截取高度= 688
+VM325:6 === [滚动校验] ===
+VM325:7 期望滚动位置 expectedY: 2064
+VM325:8 实际滚动位置 actualY: 2064
+VM325:9 偏差 diff: 0
+VM325:10 视口高度 innerHeight: 688
+VM325:11 页面总高度 scrollHeight: 5273
+VM325:12 是否隐藏固定元素 hideFixed: true
+VM325:13 是否第一张截图: false
+VM325:14 最大可滚动位置 maxY: 4585
+VM325:15 是否接近底部 isNearBottom: false
+VM325:25 ✅ 滚动位置准确
+VM325:27 ==================
+VM326:38 [视口检测] stableY= 2064 viewportBottom= 2752 actualScrollHeight= 5273 maxY= 4585
+VM326:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM326:84 === [scrollInfo 调试（基于实时高度）] ===
+VM326:85 稳定滚动位置 stableY: 2064
+VM326:86 视口高度 measuredVH: 688
+VM326:87 实时页面高度 actualScrollHeight: 5273
+VM326:88 最大可滚动位置 maxY: 4585
+VM326:89 是否接近底部 isNearBottom: false
+VM326:90 剩余高度 remaining: 3209
+VM326:91 有效截图高度 effectiveHeight: 688
+VM326:92 截取起始位置 sourceY: 0
+VM326:93 固定元素总高度 fixedElementsHeight: 0
+VM326:94 是否隐藏固定元素 hideFixed: true
+VM326:95 是否第一张截图 isFirst: false
+VM326:96 ========================
+VM327:2 === [截图后诊断] ===
+VM327:3 稳定滚动位置 stableY: 2064
+VM327:4 有效截图高度 effectiveHeight: 688
+VM327:5 截取起始位置 sourceY: 0
+VM327:6 是否第一张截图: false
+VM327:7 [截图] 已完成，准备存储segment
+VM327:8 ==================
+VM327:15 [页面宽度检测] 原始宽度: 1404
+VM327:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM327:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM327:18
+VM327:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM327:19
+VM328:2 [截图] 下次滚动到 Y= 2752 ，实际截取高度= 688
+VM330:6 === [滚动校验] ===
+VM330:7 期望滚动位置 expectedY: 2752
+VM330:8 实际滚动位置 actualY: 2752
+VM330:9 偏差 diff: 0
+VM330:10 视口高度 innerHeight: 688
+VM330:11 页面总高度 scrollHeight: 5273
+VM330:12 是否隐藏固定元素 hideFixed: true
+VM330:13 是否第一张截图: false
+VM330:14 最大可滚动位置 maxY: 4585
+VM330:15 是否接近底部 isNearBottom: false
+VM330:25 ✅ 滚动位置准确
+VM330:27 ==================
+VM331:38 [视口检测] stableY= 2752 viewportBottom= 3440 actualScrollHeight= 5273 maxY= 4585
+VM331:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM331:84 === [scrollInfo 调试（基于实时高度）] ===
+VM331:85 稳定滚动位置 stableY: 2752
+VM331:86 视口高度 measuredVH: 688
+VM331:87 实时页面高度 actualScrollHeight: 5273
+VM331:88 最大可滚动位置 maxY: 4585
+VM331:89 是否接近底部 isNearBottom: false
+VM331:90 剩余高度 remaining: 2521
+VM331:91 有效截图高度 effectiveHeight: 688
+VM331:92 截取起始位置 sourceY: 0
+VM331:93 固定元素总高度 fixedElementsHeight: 0
+VM331:94 是否隐藏固定元素 hideFixed: true
+VM331:95 是否第一张截图 isFirst: false
+VM331:96 ========================
+VM332:2 === [截图后诊断] ===
+VM332:3 稳定滚动位置 stableY: 2752
+VM332:4 有效截图高度 effectiveHeight: 688
+VM332:5 截取起始位置 sourceY: 0
+VM332:6 是否第一张截图: false
+VM332:7 [截图] 已完成，准备存储segment
+VM332:8 ==================
+VM332:15 [页面宽度检测] 原始宽度: 1404
+VM332:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM332:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM332:18
+VM332:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM332:19
+VM333:2 [截图] 下次滚动到 Y= 3440 ，实际截取高度= 688
+VM335:6 === [滚动校验] ===
+VM335:7 期望滚动位置 expectedY: 3440
+VM335:8 实际滚动位置 actualY: 3440
+VM335:9 偏差 diff: 0
+VM335:10 视口高度 innerHeight: 688
+VM335:11 页面总高度 scrollHeight: 5273
+VM335:12 是否隐藏固定元素 hideFixed: true
+VM335:13 是否第一张截图: false
+VM335:14 最大可滚动位置 maxY: 4585
+VM335:15 是否接近底部 isNearBottom: false
+VM335:25 ✅ 滚动位置准确
+VM335:27 ==================
+VM336:38 [视口检测] stableY= 3440 viewportBottom= 4128 actualScrollHeight= 5273 maxY= 4585
+VM336:39 [视口检测] isNearBottom= false exceedsMaxY= false
+VM336:84 === [scrollInfo 调试（基于实时高度）] ===
+VM336:85 稳定滚动位置 stableY: 3440
+VM336:86 视口高度 measuredVH: 688
+VM336:87 实时页面高度 actualScrollHeight: 5273
+VM336:88 最大可滚动位置 maxY: 4585
+VM336:89 是否接近底部 isNearBottom: false
+VM336:90 剩余高度 remaining: 1833
+VM336:91 有效截图高度 effectiveHeight: 688
+VM336:92 截取起始位置 sourceY: 0
+VM336:93 固定元素总高度 fixedElementsHeight: 0
+VM336:94 是否隐藏固定元素 hideFixed: true
+VM336:95 是否第一张截图 isFirst: false
+VM336:96 ========================
+VM337:2 === [截图后诊断] ===
+VM337:3 稳定滚动位置 stableY: 3440
+VM337:4 有效截图高度 effectiveHeight: 688
+VM337:5 截取起始位置 sourceY: 0
+VM337:6 是否第一张截图: false
+VM337:7 [截图] 已完成，准备存储segment
+VM337:8 ==================
+VM337:15 [页面宽度检测] 原始宽度: 1404
+VM337:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM337:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM337:18
+VM337:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM337:19
+VM338:2 [截图] 下次滚动到 Y= 4128 ，实际截取高度= 688
+VM340:6 === [滚动校验] ===
+VM340:7 期望滚动位置 expectedY: 4128
+VM340:8 实际滚动位置 actualY: 4128
+VM340:9 偏差 diff: 0
+VM340:10 视口高度 innerHeight: 688
+VM340:11 页面总高度 scrollHeight: 5273
+VM340:12 是否隐藏固定元素 hideFixed: true
+VM340:13 是否第一张截图: false
+VM340:14 最大可滚动位置 maxY: 4585
+VM340:15 是否接近底部 isNearBottom: false
+VM340:25 ✅ 滚动位置准确
+VM340:27 ==================
+VM341:38 [视口检测] stableY= 4128 viewportBottom= 4816 actualScrollHeight= 5273 maxY= 4585
+VM341:39 [视口检测] isNearBottom= false exceedsMaxY= true
+VM341:65 [maxY处理] stableY= 4128 maxY= 4585 remainingToMaxY= 457 effectiveHeight= 457 sourceY= 0
+VM341:66 [maxY处理] 截取视口顶部 457 像素（从 4128 到 4585 ）
+VM341:84 === [scrollInfo 调试（基于实时高度）] ===
+VM341:85 稳定滚动位置 stableY: 4128
+VM341:86 视口高度 measuredVH: 688
+VM341:87 实时页面高度 actualScrollHeight: 5273
+VM341:88 最大可滚动位置 maxY: 4585
+VM341:89 是否接近底部 isNearBottom: false
+VM341:90 剩余高度 remaining: 1145
+VM341:91 有效截图高度 effectiveHeight: 457
+VM341:92 截取起始位置 sourceY: 0
+VM341:93 固定元素总高度 fixedElementsHeight: 0
+VM341:94 是否隐藏固定元素 hideFixed: true
+VM341:95 是否第一张截图 isFirst: false
+VM341:96 ========================
+VM342:2 === [截图后诊断] ===
+VM342:3 稳定滚动位置 stableY: 4128
+VM342:4 有效截图高度 effectiveHeight: 457
+VM342:5 截取起始位置 sourceY: 0
+VM342:6 是否第一张截图: false
+VM342:7 [截图] 已完成，准备存储segment
+VM342:8 ==================
+VM342:15 [页面宽度检测] 原始宽度: 1404
+VM342:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM342:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM342:18
+VM342:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM342:19
+VM343:2 [截图] 下次滚动到 Y= 4585 ，实际截取高度= 457
+VM345:6 === [滚动校验] ===
+VM345:7 期望滚动位置 expectedY: 4585
+VM345:8 实际滚动位置 actualY: 4584.66650390625
+VM345:9 偏差 diff: -0.33349609375
+VM345:10 视口高度 innerHeight: 688
+VM345:11 页面总高度 scrollHeight: 5273
+VM345:12 是否隐藏固定元素 hideFixed: true
+VM345:13 是否第一张截图: false
+VM345:14 最大可滚动位置 maxY: 4585
+VM345:15 是否接近底部 isNearBottom: true
+VM345:25 ✅ 滚动位置准确
+VM345:27 ==================
+VM346:38 [视口检测] stableY= 4584.66650390625 viewportBottom= 5272.66650390625 actualScrollHeight= 5273 maxY= 4585
+VM346:39 [视口检测] isNearBottom= true exceedsMaxY= true
+VM346:55 [底部处理] stableY= 4584.66650390625 remaining= 688.33349609375 effectiveHeight= 688 sourceY= 0
+VM346:84 === [scrollInfo 调试（基于实时高度）] ===
+VM346:85 稳定滚动位置 stableY: 4584.66650390625
+VM346:86 视口高度 measuredVH: 688
+VM346:87 实时页面高度 actualScrollHeight: 5273
+VM346:88 最大可滚动位置 maxY: 4585
+VM346:89 是否接近底部 isNearBottom: true
+VM346:90 剩余高度 remaining: 688.33349609375
+VM346:91 有效截图高度 effectiveHeight: 688
+VM346:92 截取起始位置 sourceY: 0
+VM346:93 固定元素总高度 fixedElementsHeight: 0
+VM346:94 是否隐藏固定元素 hideFixed: true
+VM346:95 是否第一张截图 isFirst: false
+VM346:96 ========================
+VM347:2 === [截图后诊断] ===
+VM347:3 稳定滚动位置 stableY: 4584.66650390625
+VM347:4 有效截图高度 effectiveHeight: 688
+VM347:5 截取起始位置 sourceY: 0
+VM347:6 是否第一张截图: false
+VM347:7 [截图] 已完成，准备存储segment
+VM347:8 ==================
+VM347:15 [页面宽度检测] 原始宽度: 1404
+VM347:16 [页面宽度检测] 当前innerWidth: 1143 scrollWidth: 1143
+VM347:18 [页面宽度警告] 宽度变化: -261 像素
+(匿名) @ VM347:18
+VM347:19 [页面宽度警告] 这可能导致响应式布局变化，进而影响页面高度！
+(匿名) @ VM347:19
+VM348:2 [截图] 下次滚动到 Y= 5273 ，实际截取高度= 688
+VM349:2 [截图] 已到达底部，循环结束
+VM349:3 [截图] 最后一页统计:
+VM349:4 [截图] - 最终累加高度: 5273
+VM349:5 [截图] - 最后有效高度: 688
+VM349:6 [截图] - 截取起始位置: 0
+VM349:7 [截图] - 总段数: 8
+VM350:2 ========================================
+VM350:3 截图完成统计：
+VM350:4 总段数: 8
+VM350:5 最终累加高度: 5273
+VM350:6 原始页面高度: 5273
+VM350:7 差异: 0
+VM350:11 ✅ 累加高度与原始高度基本一致
+VM350:13 ========================================

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "网页截图工具",
+  "version": "1.0",
+  "description": "全屏截取当前网页，支持裁剪和导出PNG/PDF格式",
+  "permissions": ["activeTab", "downloads", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [{
+    "resources": ["editor.html", "editor.js", "jspdf.umd.min.js", "locales.js"],
+    "matches": ["<all_urls>"]
+  }]
+}

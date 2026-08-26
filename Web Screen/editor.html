@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图片裁剪编辑器</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a1a; color: #fff;
+      display: flex; flex-direction: column; height: 100vh;
+    }
+    .toolbar {
+      background: #2d2d2d; padding: 12px 20px;
+      display: flex; align-items: center; gap: 12px;
+      border-bottom: 1px solid #3d3d3d; flex-wrap: wrap;
+    }
+    .toolbar h1 { font-size: 16px; font-weight: 500; flex: 1; }
+    .zoom-control {
+      display: flex; align-items: center; gap: 4px;
+      background: #444; border-radius: 6px; padding: 2px;
+    }
+    .zoom-btn {
+      width: 28px; height: 28px; border: none; border-radius: 4px;
+      background: #555; color: #fff; font-size: 16px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .zoom-btn:hover { background: #666; }
+    .zoom-info {
+      font-size: 12px; color: #fff; padding: 4px 12px;
+      min-width: 50px; text-align: center;
+    }
+    .btn {
+      padding: 8px 16px; border: none; border-radius: 6px;
+      font-size: 14px; font-weight: 500; cursor: pointer;
+      transition: all 0.2s; display: flex; align-items: center; gap: 6px;
+    }
+    .btn-primary { background: #4f46e5; color: white; }
+    .btn-primary:hover { background: #4338ca; }
+    .btn-secondary { background: #444; color: #fff; }
+    .btn-secondary:hover { background: #555; }
+    .btn-success { background: #22c55e; color: white; }
+    .btn-success:hover { background: #16a34a; }
+    .btn-danger { background: #dc2626; color: white; }
+    .btn-danger:hover { background: #b91c1c; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-confirm { background: #f59e0b; color: white; }
+    .btn-confirm:hover { background: #d97706; }
+    .btn-warning { background: #f97316; color: white; }
+    .btn-warning:hover { background: #ea580c; }
+    .editor-container {
+      flex: 1; overflow: auto; display: flex;
+      justify-content: center; align-items: flex-start;
+      padding: 20px; background: #0a0a0a;
+      position: relative;
+    }
+    .canvas-wrapper {
+      position: relative; overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+      margin: auto;
+    }
+    .canvas-wrapper img { display: block; }
+    .crop-overlay {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 10;
+    }
+    .crop-overlay.hidden { display: none; }
+    .crop-overlay.active { pointer-events: auto; cursor: crosshair; }
+    .crop-area {
+      position: absolute; border: 2px solid #3b82f6;
+      z-index: 20; cursor: move;
+    }
+    .crop-area .clear-area {
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: transparent;
+    }
+    .resize-handle {
+      position: absolute; width: 14px; height: 14px;
+      background: #3b82f6; border: 2px solid #fff;
+      border-radius: 50%; z-index: 30;
+    }
+    .resize-handle.top-left { top: -7px; left: -7px; cursor: nwse-resize; }
+    .resize-handle.top-right { top: -7px; right: -7px; cursor: nesw-resize; }
+    .resize-handle.bottom-left { bottom: -7px; left: -7px; cursor: nesw-resize; }
+    .resize-handle.bottom-right { bottom: -7px; right: -7px; cursor: nwse-resize; }
+    .resize-handle.top { top: -7px; left: 50%; transform: translateX(-50%); cursor: ns-resize; }
+    .resize-handle.bottom { bottom: -7px; left: 50%; transform: translateX(-50%); cursor: ns-resize; }
+    .resize-handle.left { left: -7px; top: 50%; transform: translateY(-50%); cursor: ew-resize; }
+    .resize-handle.right { right: -7px; top: 50%; transform: translateY(-50%); cursor: ew-resize; }
+    .crop-info {
+      position: absolute; bottom: -35px; left: 0;
+      font-size: 12px; color: #888; white-space: nowrap;
+      background: rgba(0,0,0,0.5); padding: 4px 8px; border-radius: 4px;
+    }
+    .hint-text {
+      position: fixed; top: 80px; left: 50%; transform: translateX(-50%);
+      background: rgba(79, 70, 229, 0.9); color: white;
+      padding: 10px 20px; border-radius: 6px; font-size: 14px;
+      z-index: 100; display: none;
+    }
+    .no-image { text-align: center; color: #666; }
+    .no-image h2 { font-size: 24px; margin-bottom: 10px; }
+    .no-image p { font-size: 14px; }
+    .progress-info {
+      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      background: rgba(0,0,0,0.8); padding: 20px 40px; border-radius: 8px;
+      z-index: 50; text-align: center;
+    }
+    .progress-info .spinner {
+      width: 40px; height: 40px; border: 3px solid #f3f3f3;
+      border-top: 3px solid #4f46e5; border-radius: 50%;
+      animation: spin 1s linear infinite; margin: 0 auto 15px;
+    }
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <h1 data-i18n="editorTitle">图片裁剪编辑器</h1>
+    <div class="zoom-control">
+      <button class="zoom-btn" id="zoomOutBtn">−</button>
+      <span class="zoom-info" id="zoomInfo">100%</span>
+      <button class="zoom-btn" id="zoomInBtn">+</button>
+    </div>
+    <button class="btn btn-success" id="selectAreaBtn" data-i18n="selectCrop">选区裁剪</button>
+    <button class="btn btn-confirm" id="confirmCropBtn" data-i18n="confirmCrop" style="display:none;">确定裁剪</button>
+    <button class="btn btn-secondary" id="resetZoomBtn" data-i18n="resetZoom">重置缩放</button>
+    <button class="btn btn-warning" id="copyImageBtn" data-i18n="copyImage">复制图片</button>
+    <button class="btn btn-primary" id="exportPngBtn" data-i18n="exportPng">导出 PNG</button>
+    <button class="btn btn-primary" id="exportPdfBtn" data-i18n="exportPdf">导出 PDF</button>
+    <button class="btn btn-danger" id="closeBtn" data-i18n="close">关闭</button>
+  </div>
+  
+  <div class="hint-text" id="hintText" data-i18n="hintSelect">按住 Ctrl + 滚轮缩放图片，拖拽选择裁剪区域，按 Enter 确定</div>
+  
+  <div class="editor-container" id="editorContainer">
+    <div class="no-image" id="noImage">
+      <h2 data-i18n="errorNoImage">未找到图片</h2>
+      <p data-i18n="extDesc">请先截取网页图片</p>
+    </div>
+  </div>
+  
+  <script src="locales.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
